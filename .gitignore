@@ -1,0 +1,21 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# MLflow local tracking artifacts & database
+mlruns/
+mlflow.db
+mlartifacts/
+
+# OS files
+.DS_Store
+Thumbs.db
