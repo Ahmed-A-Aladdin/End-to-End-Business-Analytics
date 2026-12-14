@@ -30,7 +30,8 @@ An end-to-end business analytics and machine learning project built for the Digi
 │   ├── Technical_Report.md                         # Mathematical formulation & MLflow specs
 │   ├── Project_documentation.md                    # Full technical documentation
 │   ├── Project_Proposal.pdf                        # Original DEPI project proposal
-│   ├── Walmart_Sales_Intelligence_Presentation.pdf # Project slide deck
+│   ├── Walmart_Sales_Intelligence_Presentation.pdf # Project slide deck (PDF)
+│   ├── Walmart_Sales_Intelligence_Presentation.pptx # Editable PowerPoint deck
 │   └── project_overview_infographic.jpg            # End-to-end architecture overview
 └── requirements.txt
 ```
@@ -73,6 +74,7 @@ The relational warehouse schema in `sql/` implements the three-table star design
 - [Comprehensive Project Documentation](docs/Project_documentation.md)
 - [Project Proposal (PDF)](docs/Project_Proposal.pdf)
 - [Project Presentation (PDF)](docs/Walmart_Sales_Intelligence_Presentation.pdf)
+- [Project Presentation (PowerPoint)](docs/Walmart_Sales_Intelligence_Presentation.pptx)
 - [Project Overview Infographic](docs/project_overview_infographic.jpg)
 
 ## Run locally
